@@ -1,0 +1,34 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Age Calculator</h1>
+  
+<p id="userType">👤 Guest User</p>
+  <button onclick="login()">Login</button>
+  <br><br>
+<input type="text" id="username" placeholder="Enter your name">
+<button onclick="saveName()">Save Name</button>
+
+<p id="profileName"></p>
+
+<button onclick="logout()">Logout</button>
+
+
+    <input type="date" id="dob">
+    <button onclick="calculateAge()">Calculate</button>
+
+    <p id="result"></p>
+  <h3>📜 History</h3>
+<ul id="history"></ul>
+   <button onclick="clearHistory()">🗑️ Clear History</button>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
